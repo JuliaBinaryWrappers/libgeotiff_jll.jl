@@ -1,160 +1,160 @@
 [[libgeotiff]]
 arch = "aarch64"
-git-tree-sha1 = "99a3cc4fca09bb791c8b76c40daa9abee5fff3b3"
+git-tree-sha1 = "875b5a6bf03e991ed129eecb3528a4b09dedbe27"
 os = "macos"
 
     [[libgeotiff.download]]
-    sha256 = "bb3c32d33cd802daeb61dcba5c8e54644ec24ad3cfddf10c4c72f65e256820bf"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.aarch64-apple-darwin.tar.gz"
+    sha256 = "0337a18a1a7e34857321a15b6a3814afe43371d36ca335fb07715f250734d7d7"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.aarch64-apple-darwin.tar.gz"
 [[libgeotiff]]
 arch = "aarch64"
-git-tree-sha1 = "403b09a53153e5f502b1e7b0c7a3a42127150cfa"
+git-tree-sha1 = "abfbd6f762a070af478838d66318819d6b1785ad"
 libc = "glibc"
 os = "linux"
 
     [[libgeotiff.download]]
-    sha256 = "993079aaac75a0a85027d5eb1a9109d5ae2b8a26561501c5ab34ff14b9790f2f"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.aarch64-linux-gnu.tar.gz"
+    sha256 = "6519a316666455a9140ee96c11330985d5d2910068958e3caca3b2a6b1c7d166"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.aarch64-linux-gnu.tar.gz"
 [[libgeotiff]]
 arch = "aarch64"
-git-tree-sha1 = "0b1668fe5166f5374ea5af819a1b5b52425fc7e7"
+git-tree-sha1 = "c7c0299239f19e82b149ae1be25490ead1437b5a"
 libc = "musl"
 os = "linux"
 
     [[libgeotiff.download]]
-    sha256 = "9f76af59ec456b60f247ae306fc483181c75fdbd9acfbf5ca2a22555881ed163"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.aarch64-linux-musl.tar.gz"
+    sha256 = "e1e0e813923bb2095c452090b1fef71ce0c6be8e8bfad4c1f65fc17e4d3a00bb"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.aarch64-linux-musl.tar.gz"
 [[libgeotiff]]
 arch = "aarch64"
-git-tree-sha1 = "b93ca2678ddb3ce43394d35f803178a1f0968e75"
+git-tree-sha1 = "267851e4a1192b10f29eef364184d7a4aadd0a7f"
 os = "freebsd"
 
     [[libgeotiff.download]]
-    sha256 = "b2ebc108aae7188be9c0eb703bf671c33e78e8a0f11ec3c8c8bba9044ee279c6"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "8e88f639acb3f9c9224111795e85632acf1daa140bf9f09f2b6fefd04b4135e6"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.aarch64-unknown-freebsd.tar.gz"
 [[libgeotiff]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "a158eceaa3498387be38bdce504407fe58b6fab1"
+git-tree-sha1 = "62df3bb5764d12f298c781485ad1c0d086994c05"
 libc = "glibc"
 os = "linux"
 
     [[libgeotiff.download]]
-    sha256 = "bd00dd072727e8338188666adf925d77bd12c174f603c15928b41a92ebcd36e9"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "f79c4d22aff962242bb61ecc67d38374f92c06f5d149b5fb0ee796e7bd691e41"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.armv6l-linux-gnueabihf.tar.gz"
 [[libgeotiff]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "e8be8f1d6a6aabc1039718924aac2b30544fa9e1"
+git-tree-sha1 = "168deefaba8f5e35a343c42703f4141043d46a21"
 libc = "musl"
 os = "linux"
 
     [[libgeotiff.download]]
-    sha256 = "2f4564947ee97c2b8348edd306f562ffa33a50cd0e73d2f66c71288c7bef94d5"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "d4721c6662b1085becde8f5c29edcf0a6e1e5bd37b44a5a13790e884407150d2"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.armv6l-linux-musleabihf.tar.gz"
 [[libgeotiff]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "50a1c00ed30712efde66ec425dad617fb1906c69"
+git-tree-sha1 = "9cdf26f66f3bf71eec763a7a29a8fd49cc50a2cb"
 libc = "glibc"
 os = "linux"
 
     [[libgeotiff.download]]
-    sha256 = "f1322fd153dc0b87fe3c5ac09cfcb6f199d0658a76bc4019e8bacf95d9eeb3d2"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "c95e0916fe2f64a9f90342fd41dcc5c01ebec0c335530c021d4d849d6c12586f"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.armv7l-linux-gnueabihf.tar.gz"
 [[libgeotiff]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "78f67afa812589b314ca968aaeada9585aa5c2d3"
+git-tree-sha1 = "7ab1a3a13260f81459cd13f717cd5ee249753c12"
 libc = "musl"
 os = "linux"
 
     [[libgeotiff.download]]
-    sha256 = "dcb26b94b6b24ac262c7e22fd12c3d5f95ebfc18775dc68ea29f3c1c38f0c52e"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "05a38c6e8288fdbe905726a495f41aad2a953b7e8c05b53c689486b447e3a0b3"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.armv7l-linux-musleabihf.tar.gz"
 [[libgeotiff]]
 arch = "i686"
-git-tree-sha1 = "2a61232ca36cfd2e6f67f44959d565a2cb2aad02"
+git-tree-sha1 = "45578c6138f074adda0750eb7d21ae7bb42c633b"
 libc = "glibc"
 os = "linux"
 
     [[libgeotiff.download]]
-    sha256 = "3a06bfd420db8b5ed62af9003ccc4dc0ba5d444459bd1ef09907f49fb9205b17"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.i686-linux-gnu.tar.gz"
+    sha256 = "34a9fb30ad214e9c585f0395ce7b595a490f726fb90f3669fbf015b8f9a10912"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.i686-linux-gnu.tar.gz"
 [[libgeotiff]]
 arch = "i686"
-git-tree-sha1 = "dc034a886c2d08e5c635a9be0fb223839312c784"
+git-tree-sha1 = "21a4e17d138038cda1eca928c57f5ea71fdde921"
 libc = "musl"
 os = "linux"
 
     [[libgeotiff.download]]
-    sha256 = "82e8fcc19a184cb7381666d0f8b2bb7f173eacf6bad2b0d58173c81c3618f6cf"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.i686-linux-musl.tar.gz"
+    sha256 = "33060cc6fd4d2c4e8c249298e126fc19c860a8f4f1cc762fe6d82288781100ca"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.i686-linux-musl.tar.gz"
 [[libgeotiff]]
 arch = "i686"
-git-tree-sha1 = "9b9876de85fb62c5a366a055dfdc583960d78a00"
+git-tree-sha1 = "555964eefb157eb31b8c9f54efe45b37be284536"
 os = "windows"
 
     [[libgeotiff.download]]
-    sha256 = "da612bd2cdca417e9ddceee1054667cafecb47f7efd8bfe179784a588c9874b2"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.i686-w64-mingw32.tar.gz"
+    sha256 = "2f9ffc4db38f757bc5be7e44570c069a02df2a9a53c059cbdeb190674efc73c2"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.i686-w64-mingw32.tar.gz"
 [[libgeotiff]]
 arch = "powerpc64le"
-git-tree-sha1 = "c22afe90ed3d60d3d926041339e43602430e1bb4"
+git-tree-sha1 = "b441f36f7226aeb05426daf1376aae84409e6de8"
 libc = "glibc"
 os = "linux"
 
     [[libgeotiff.download]]
-    sha256 = "5cd95ea0f82591812d0ce7e2b2f84d669d215b1c66cc511dd87aa7450255153d"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "93133c68ebc91d73c18f44d578c398b01125d5eccdbca6529d0f8310a05a9c96"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.powerpc64le-linux-gnu.tar.gz"
 [[libgeotiff]]
 arch = "riscv64"
-git-tree-sha1 = "350f1f8c14a9bc7532a1d4f15866f2cfbeb384f4"
+git-tree-sha1 = "a576e8e269b12657095b110194778816ca5c0e32"
 libc = "glibc"
 os = "linux"
 
     [[libgeotiff.download]]
-    sha256 = "e60ebacd0591ce4fcb09bf634b5221ed2ff7713f9cc957c73f9957c4a7ec9bc3"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.riscv64-linux-gnu.tar.gz"
+    sha256 = "1e892f03136bc00b0efaf9fdde8e116bd3e232ed5c51275111528a3b7d91062e"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.riscv64-linux-gnu.tar.gz"
 [[libgeotiff]]
 arch = "x86_64"
-git-tree-sha1 = "92d553331d3ba7d4a5c9f9744a650951095f808e"
+git-tree-sha1 = "d30e6fd7f546fde7ff3f82ab41711b2c09e36630"
 os = "macos"
 
     [[libgeotiff.download]]
-    sha256 = "c27a8021fc3b7e7f3177acfaa00a9e4ab723740aeb15a8494617cf84338274ab"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.x86_64-apple-darwin.tar.gz"
+    sha256 = "a85e0b042304c85da9ec23bd4221ec89b42459c78cd0f299766b3e10e58c0976"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.x86_64-apple-darwin.tar.gz"
 [[libgeotiff]]
 arch = "x86_64"
-git-tree-sha1 = "7967f0f1d4ed07fef48d8dfb3152d4a7ed703278"
+git-tree-sha1 = "49e02841488e523697ac7ebd6901adeb7fbfca76"
 libc = "glibc"
 os = "linux"
 
     [[libgeotiff.download]]
-    sha256 = "f51ff3496cd2b8183ff3e8ba74aa808cb71714640f08e7c657c7c165d18a7b1b"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.x86_64-linux-gnu.tar.gz"
+    sha256 = "69cf27a8b48824e179cb32ed337bfba8c5f0c68366c71c83b75e37f3ceed47cd"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.x86_64-linux-gnu.tar.gz"
 [[libgeotiff]]
 arch = "x86_64"
-git-tree-sha1 = "531eaaec9d360a092e2e546c1ac35b164eac771a"
+git-tree-sha1 = "ecf15c3e2cfbf6215c12b2ed715f8d306b4dd11c"
 libc = "musl"
 os = "linux"
 
     [[libgeotiff.download]]
-    sha256 = "ef17a966ced13cec8ae972f4bb6e8e98890c97ba6d61b1423184d3dce2a3c788"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.x86_64-linux-musl.tar.gz"
+    sha256 = "fd7aee1d9f6c60ba4ea37ff25706ff9f22b8b248cdd2b85f794f57077981695d"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.x86_64-linux-musl.tar.gz"
 [[libgeotiff]]
 arch = "x86_64"
-git-tree-sha1 = "a801deedebc0a4b1339d754dace0f0515c401b38"
+git-tree-sha1 = "f3c2a2ce228bb785347451034d544c4ac66ae685"
 os = "freebsd"
 
     [[libgeotiff.download]]
-    sha256 = "6626d3eadcd688eada07d8006586ba83951f1c6e0118a1003629833850473447"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "98d6a92d796197f8b891c80b9653b583a7c96df258964feba081e901df29f4ab"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.x86_64-unknown-freebsd.tar.gz"
 [[libgeotiff]]
 arch = "x86_64"
-git-tree-sha1 = "7e390065eac61e880d9ed0f902a98e85dc913844"
+git-tree-sha1 = "ff17827b553ef3c8732c3bc92fac7b9648ec17e5"
 os = "windows"
 
     [[libgeotiff.download]]
-    sha256 = "58cb8b7cbe5dc238c239e6507ab9c573f794d6d750c1828eecb1b2470892f75a"
-    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.400+0/libgeotiff.v100.702.400.x86_64-w64-mingw32.tar.gz"
+    sha256 = "3a68e5cd8bb455237dd1867c1121fa5d35604335c5c63704976373753c3c09a0"
+    url = "https://github.com/JuliaBinaryWrappers/libgeotiff_jll.jl/releases/download/libgeotiff-v100.702.500+0/libgeotiff.v100.702.500.x86_64-w64-mingw32.tar.gz"

@@ -8,10 +8,10 @@ using PROJ_jll
 using Zlib_jll
 JLLWrappers.@generate_wrapper_header("libgeotiff")
 JLLWrappers.@declare_library_product(libgeotiff, "libgeotiff.so.5")
-JLLWrappers.@declare_executable_product(applygeo)
+JLLWrappers.@declare_executable_product(makegeo)
 JLLWrappers.@declare_executable_product(geotifcp)
 JLLWrappers.@declare_executable_product(listgeo)
-JLLWrappers.@declare_executable_product(makegeo)
+JLLWrappers.@declare_executable_product(applygeo)
 function __init__()
     JLLWrappers.@generate_init_header(JpegTurbo_jll, LibCURL_jll, Libtiff_jll, PROJ_jll, Zlib_jll)
     JLLWrappers.@init_library_product(
@@ -21,8 +21,8 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        applygeo,
-        "bin/applygeo",
+        makegeo,
+        "bin/makegeo",
     )
 
     JLLWrappers.@init_executable_product(
@@ -36,8 +36,8 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        makegeo,
-        "bin/makegeo",
+        applygeo,
+        "bin/applygeo",
     )
 
     JLLWrappers.@generate_init_footer()
